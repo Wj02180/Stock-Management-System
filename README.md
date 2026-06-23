@@ -31,7 +31,7 @@ The system is built using strong object-oriented design principles, including si
 * **IDE:** Eclipse IDE (as recommended by the assignment guidelines)
 
 ## 👨‍💻 Contributors 👥
-This project was developed collaboratively by Group 86. 
+This project was developed collaboratively by:
 * 🎓 Owi Wilson
 * 🎓 Tan Cheng Lock
 * 🎓 Ng Wei Jie
